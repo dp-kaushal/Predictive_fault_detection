@@ -1,0 +1,7 @@
+,Training Accuracy (%),Testing Accuracy (%),CV Accuracy Mean (%),CV Accuracy Std (%),Precision (%),Recall (%),F1-Score (%),ROC-AUC (%),True Positive (TP),True Negative (TN),False Positive (FP),False Negative (FN)
+TabNet,97.37,97.4,N/A,N/A,79.41,31.76,45.38,92.99,27,2408,7,58
+Isolation Forest,93.84,93.68,N/A,N/A,13.86,16.47,15.05,74.54,14,2328,87,71
+HistGradientBoosting,100.0,98.6,98.4,0.28,85.71,70.59,77.42,97.61,60,2405,10,25
+Stacking Classifier,99.64,98.24,98.15,0.19,76.62,69.41,72.84,96.62,59,2397,18,26
+Random Forest,99.17,97.28,97.45,0.5,57.52,76.47,65.66,97.62,65,2367,48,20
+QDA,96.45,96.52,96.44,0.44,47.06,18.82,26.89,90.58,16,2397,18,69
